@@ -1,0 +1,176 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --verde-principal: #2E7D32;
+    --verde-claro: #E8F5E9;
+    --azul-principal: #1565C0;
+    --azul-claro: #E3F2FD;
+    --amarelo-destaque: #FBC02D;
+    --escuro: #212121;
+    --branco: #FFFFFF;
+}
+
+body {
+    background-color: #F5F5F5;
+    color: var(--escuro);
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--branco);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--verde-principal);
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Seção Hero (Chamada Principal) */
+.hero {
+    background: linear-gradient(135deg, var(--verde-principal), var(--azul-principal));
+    color: var(--branco);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Formulário de E-mail (Chamativo e Organizado) */
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto 15px auto;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.newsletter-form button {
+    background-color: var(--amarelo-destaque);
+    color: var(--escuro);
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.newsletter-form button:hover {
+    transform: scale(1.05);
+}
+
+/* Mensagem de sucesso */
+.hidden-message {
+    font-weight: bold;
+    margin-top: 10px;
+    display: none;
+}
+
+/* Bloco de Conteúdo (Blog) */
+.content-section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.content-section h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: var(--azul-principal);
+}
+
+.grid-articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Cards do Blog */
+.card {
+    background-color: var(--branco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: translateY 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-image {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+}
+
+.bg-azul { background-color: var(--azul-claro); }
+.bg-verde { background-color: var(--verde-claro); }
+.bg-amarelo { background-color: #FFF9C4; }
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--escuro);
+}
+
+.card-body p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: var(--branco);
+    color: #777;
+    font-size: 14px;
+    margin-top: 60px;
+}
